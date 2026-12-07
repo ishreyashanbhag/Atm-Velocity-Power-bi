@@ -60,7 +60,7 @@ This project analyses the reliability and maintenance performance of a 200-ATM b
 
 Both fact tables connect to `Dim_ATM` and `Dim_Date` through one-to-many, single-direction relationships. There are no fact-to-fact relationships.
 
-![Data model](images/data-model.png)
+![Data model](data-model.png)
 
 | KPI | Definition |
 |---|---|
