@@ -12,7 +12,7 @@ This project analyses the reliability and maintenance performance of a 200-ATM b
 **Presentation Link:**
 [Click here to View](YOUR_VIDEO_LINK)
 
-![Landing page](images/landing-page.png)
+![Landing page](landing-page.png)
 
 ## Table of Contents
 
