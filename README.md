@@ -78,25 +78,25 @@ Both fact tables connect to `Dim_ATM` and `Dim_Date` through one-to-many, single
 * 200 ATMs, 99.86% availability, about 4,879 hours of downtime, 1,500 tickets, MTTR 60.07 hours, SLA compliance 59.07%.
 * Region scorecard shows downtime per ATM and SLA together. North loses the most downtime per ATM (27.3 hrs) and South has the lowest SLA (55.6%).
 
-![Executive Overview](images/executive-overview.png)
+![Executive Overview](executive-overview.png)
 
 ### 2. Reliability
 * Downtime per ATM by model and location type, plus error-category breakdown.
 * A Top 10 ATM chart with a network-average line. The worst ATMs lose 47 to 71 hours against a 24.4-hour average.
 
-![Reliability](images/reliability.png)
+![Reliability](reliability.png)
 
 ### 3. Maintenance
 * Average response 24.09 hrs + MTTR 60.07 hrs = 84.16 hrs resolution time.
 * Total maintenance cost of about 1.27M, with parts at 68% of the total. Cost by region, remote vs on-site fixes, and resolution time by ATM criticality.
 
-![Maintenance](images/maintenance.png)
+![Maintenance](maintenance.png)
 
 ### 4. SLA & Tech
 * 886 tickets within SLA and 614 breached, missing the 96-hour limit by 26 hours on average.
 * Monthly SLA trend against a 95% target, Top 10 slowest technicians, and a technician scorecard (minimum 20 tickets), with key insights and recommendations.
 
-![SLA & Tech](images/sla-tech.png)
+![SLA & Tech](sla-tech.png)
 
 ## Key Insights
 
